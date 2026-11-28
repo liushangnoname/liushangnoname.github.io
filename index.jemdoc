@@ -42,7 +42,7 @@ Within these broad areas, I am interested in theoretically grounded methodologic
 
 === LLM Alignment and Trustworthiness
 . Wasserstein Distributionally Robust Regret Optimization for Reinforcement Learning from Human Feedback \n
-Yikai Wang\*, *Shang Liu\**, Jose Blanchet, \[[https://arxiv.org/abs/2605.00155/ arXiv]\]. \n
+Yikai Wang\*, *Shang Liu\**, Jose Blanchet, reject and resubmit at /Operations Research/, \[[https://arxiv.org/abs/2605.00155/ arXiv]\]. \n
 /TL;DR:/ When RLHF only observes a proxy reward, minimizing worst-case regret mitigates reward over-optimization without becoming either over-optimistic or over-pessimistic.
 . Incentivizing High-Quality Human Annotations with Golden Questions \n
 *Shang Liu*, Zhongze Cai, Hanzhao Wang, Zhongyao Ma, Xiaocheng Li, \[[http://arxiv.org/abs/2505.19134/ arXiv]\]. \n
